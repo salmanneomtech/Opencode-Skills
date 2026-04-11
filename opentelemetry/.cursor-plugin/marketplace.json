@@ -1,0 +1,22 @@
+{
+  "name": "opentelemetry-skill",
+  "owner": {
+    "name": "o11y.dev"
+  },
+  "metadata": {
+    "description": "OpenTelemetry observability engineering skill for Cursor",
+    "version": "1.1.0"
+  },
+  "homepage": "https://skills.o11y.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/o11y-dev/opentelemetry-skill"
+  },
+  "plugins": [
+    {
+      "name": "opentelemetry-skill",
+      "source": ".",
+      "description": "Expert OpenTelemetry observability engineering assistant with progressive disclosure and production-ready guidance"
+    }
+  ]
+}
